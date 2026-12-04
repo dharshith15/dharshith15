@@ -5,7 +5,7 @@
 <table>
 <tr>
 <td align="center" width="30%">
-  <a href="https://github.com/dharshith15.png?size=256"><img src="./assets/portrait.svg" width="200" alt="ASCII portrait of Dharshith Murugan generated from his GitHub avatar"></a>
+  <a href="https://github.com/dharshith15.png?size=256"><img src="https://github.com/dharshith15.png?size=256" width="200" alt="Dharshith Murugan's GitHub profile photo"></a>
 </td>
 <td>
   <h2><code>&gt; whoami</code></h2>
