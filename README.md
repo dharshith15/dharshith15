@@ -39,4 +39,4 @@ No public language data yet — building the first project in the open.
 
 <a href="https://github.com/dharshith15">GitHub</a>
 
-<p align="center"><sub>Dharshith Murugan · Creative portfolio generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Dharshith Murugan ></p>
