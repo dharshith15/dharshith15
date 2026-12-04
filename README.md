@@ -1,41 +1,44 @@
-## Selected work
-
-<div align="center">
-
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/hero?username=dharshith15&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F336474648%3Fu%3D4d572689edc597a6f13c850dbcad1ac77761e638%26v%3D4" alt="dharshith15 hero visual" />
-</p>
-
-<h1>Dharshith Murugan</h1>
-<p><b>Developer</b></p>
-
-</div>
-
-## The idea behind the work
-
-> AI &amp; Data Science Student | Python | Machine Learning | Computer Vision | IoT | YOLOv8 | PyTorch | TensorFlow | Building practical AI solutions
-
-- 📍 Based in **Coimbatore**
-- 🏢 Studying at **Sri Ramakrishna Engineering College**
-- 👥 **0** followers · **0** following
-
-*Small, useful work over vague claims.*
-
-## Case studies
+<h1 align="center">
+  <img src="./assets/wordmark.svg" alt="Dharshith Murugan" width="960">
+</h1>
 
 <table>
-<tr><td width="32%"><b><a href="https://github.com/dharshith15/dharshith15">dharshith15</a></b></td><td>A selected project from this GitHub profile.<br/><sub>open source · 0 stars</sub></td></tr>
+<tr>
+<td align="center" width="30%">
+  <a href="https://github.com/dharshith15.png?size=256"><img src="./assets/portrait.svg" width="200" alt="ASCII portrait of Dharshith Murugan generated from his GitHub avatar"></a>
+</td>
+<td>
+  <h2><code>&gt; whoami</code></h2>
+  <strong>Dharshith Murugan</strong><br>
+  AI &amp; Data Science Student<br>
+  Sri Ramakrishna Engineering College<br>
+  Coimbatore, India
+  <p>Building practical AI solutions with machine learning and computer vision, and exploring IoT.</p>
+  <a href="https://github.com/dharshith15">GitHub</a> · <a href="https://www.linkedin.com/in/dharshith-murugan-04667933a/">LinkedIn</a>
+</td>
+</tr>
 </table>
 
-## Creative toolkit
+## `> toolkit`
 
-No public language data yet — building the first project in the open.
+**Public repository languages**
 
-## Make something memorable
+<img src="https://img.shields.io/badge/Python-163b30?style=flat-square&amp;logo=python&amp;logoColor=b9ffdd" alt="Python"> <img src="https://img.shields.io/badge/Java-163b30?style=flat-square&amp;logo=openjdk&amp;logoColor=b9ffdd" alt="Java">
 
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/social?username=dharshith15&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F336474648%3Fu%3D4d572689edc597a6f13c850dbcad1ac77761e638%26v%3D4" alt="dharshith15 social visual" />
-</p>
+**Profile focus**
 
-<a href="https://github.com/dharshith15">GitHub</a>
+<img src="https://img.shields.io/badge/YOLOv8-163b30?style=flat-square&amp;logo=ultralytics&amp;logoColor=b9ffdd" alt="YOLOv8"> <img src="https://img.shields.io/badge/PyTorch-163b30?style=flat-square&amp;logo=pytorch&amp;logoColor=b9ffdd" alt="PyTorch"> <img src="https://img.shields.io/badge/TensorFlow-163b30?style=flat-square&amp;logo=tensorflow&amp;logoColor=b9ffdd" alt="TensorFlow">
 
+## `> selected projects`
+
+| Repository | Work |
+| --- | --- |
+| [AgroSphere360](https://github.com/dharshith15/AgroSphere360) | **Contributor fork** · ESP32 and MicroPython environmental monitoring with temperature, humidity and gas sensors. |
+| [Java-training-1](https://github.com/dharshith15/Java-training-1) | Java fundamentals and daily exercises. |
+
+## `> github activity`
+
+[![Public repositories on GitHub](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fapi.github.com%2Fusers%2Fdharshith15&query=%24.public_repos&label=public%20repos&style=flat-square&color=197b56)](https://github.com/dharshith15?tab=repositories)
+[![Followers on GitHub](https://img.shields.io/github/followers/dharshith15?style=flat-square&color=197b56)](https://github.com/dharshith15?tab=followers)
+
+[![Public GitHub contribution calendar for dharshith15](https://ghchart.rshah.org/35a477/dharshith15)](https://github.com/dharshith15#contribution-activity)
