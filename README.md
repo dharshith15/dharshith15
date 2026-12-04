@@ -7,7 +7,7 @@
 </p>
 
 <h1>Dharshith Murugan</h1>
-<p><b>Freelance developer or consultant</b></p>
+<p><b>Developer</b></p>
 
 </div>
 
