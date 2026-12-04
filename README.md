@@ -39,4 +39,3 @@ No public language data yet — building the first project in the open.
 
 <a href="https://github.com/dharshith15">GitHub</a>
 
-<p align="center"><sub>Dharshith Murugan ></p>
